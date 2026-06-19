@@ -28,7 +28,19 @@ public class Post {
     }
 
     public long countReactionByType(ReactionType type) {
-        throw new UnsupportedOperationException("TODO");
+        long count = 0;
+        for (Reaction reaction : reactions) {
+           if (reaction.getType() == type) {
+               count++;
+           }
+        }
+        return count;
+    }
+
+    public long countReactionByType2(ReactionType type) {
+        return reactions.stream()
+                .filter(reaction -> reaction.getType() == type)
+                .count();
     }
 
     public void addReaction(int id, ReactionType reactionType, User secondUser) {
