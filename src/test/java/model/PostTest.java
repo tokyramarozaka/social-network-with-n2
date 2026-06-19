@@ -29,7 +29,7 @@ class PostTest {
         var secondUser = new User(2, "Mahefa", "Razafitsialonina", "mahefa@hei.mail.com");
         var thirdUser = new User(3, "Ny Hasina", "Vagno", "vagno@mail.hei.school");
         post.addReaction(1, LIKE, secondUser);
-        post.addRection(2, HAHA, thirdUser);
+        post.addReaction(2, HAHA, thirdUser);
 
         var hahaCount = post.countReactionByType(HAHA);
 
